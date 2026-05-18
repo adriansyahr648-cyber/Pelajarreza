@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio Andi Muhammad Fachreza</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+      color:white;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:auto;
+      background:white;
+      color:#111;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .header{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:30px 20px;
+    }
+
+    .header h1{
+      font-size:40px;
+      letter-spacing:2px;
+    }
+
+    .header p{
+      margin-top:10px;
+      font-size:18px;
+      color:#cbd5e1;
+    }
+
+    .profile{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:center;
+      gap:30px;
+      padding:40px 20px;
+    }
+
+    .profile img{
+      width:300px;
+      border-radius:20px;
+      border:5px solid #0f172a;
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .quote{
+      max-width:400px;
+    }
+
+    .quote h2{
+      font-size:45px;
+      color:#0f172a;
+    }
+
+    .quote p{
+      margin-top:15px;
+      font-size:20px;
+      line-height:1.6;
+    }
+
+    .biodata{
+      padding:40px 30px;
+      background:#f8fafc;
+    }
+
+    .biodata h2{
+      text-align:center;
+      margin-bottom:30px;
+      color:#0f172a;
+      font-size:35px;
+    }
+
+    .data{
+      display:grid;
+      grid-template-columns:200px auto;
+      gap:15px;
+      margin-bottom:20px;
+      font-size:20px;
+    }
+
+    .label{
+      font-weight:bold;
+      color:#0f172a;
+    }
+
+    .footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      font-size:18px;
+    }
+
+    @media(max-width:768px){
+      .profile{
+        flex-direction:column;
+      }
+
+      .profile img{
+        width:90%;
+      }
+
+      .quote h2{
+        font-size:35px;
+        text-align:center;
+      }
+
+      .quote p{
+        text-align:center;
+      }
+
+      .data{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>PORTOFOLIO</h1>
+      <p>Andi Muhammad Fachreza</p>
+    </div>
+
+    <div class="profile">
+
+      <!-- Ganti foto.jpg dengan nama foto kamu -->
+      <img src="reza.jpg" alt="Foto Andi Muhammad Fachreza">
+
+      <div class="quote">
+        <h2>Halo!</h2>
+        <p>
+          “Terus belajar, berkembang, dan menjadi versi terbaik diri sendiri.”
+        </p>
+      </div>
+
+    </div>
+
+    <div class="biodata">
+      <h2>Biodata Diri</h2>
+
+      <div class="data">
+        <div class="label">Nama</div>
+        <div>: Andi Muhammad Fachreza</div>
+      </div>
+
+      <div class="data">
+        <div class="label">Kelas</div>
+        <div>: X TKJ 2</div>
+      </div>
+
+      <div class="data">
+        <div class="label">Ayah</div>
+        <div>: Andi Masyudin</div>
+      </div>
+
+      <div class="data">
+        <div class="label">Ibu</div>
+        <div>: Saidah</div>
+      </div>
+
+      <div class="data">
+        <div class="label">Alamat</div>
+        <div>: Jln Abu Bakar Lambogo 2</div>
+      </div>
+
+      <div class="data">
+        <div class="label">Prinsip Hidup</div>
+        <div>: Ingin membahagiakan orang tua.</div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      “Usaha tidak akan mengkhianati hasil.”
+    </div>
+
+  </div>
+
+</body>
+</html>
